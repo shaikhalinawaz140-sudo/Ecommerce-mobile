@@ -3,7 +3,9 @@
   import { initializeApp } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-app.js";
   import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-analytics.js";
   import {getAuth } from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
-    import{GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged} from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
+    import{GoogleAuthProvider,
+          singInWithEmailAndPassword,    
+      signInWithPopup, signOut, onAuthStateChanged} from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
     const firebaseConfig = {
     apiKey: "AIzaSyBsgQdxPlgUUWjmnbe_me_6Ni5Wayhfx-o",
     authDomain: "e-commerce-mobile-2be52.firebaseapp.com",
@@ -30,11 +32,12 @@ export {
     getAuth,
     auth,
     db,
+    signInWithPopup,
     signInWithEmailAndPassword,
     // createUserWithEmailAndPassword,
     signOut,
     GoogleAuthProvider,
-     signInWithPopup,
+    
   onAuthStateChanged,
     provider,
 }
