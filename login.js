@@ -37,14 +37,16 @@ createUserWithEmailAndPassword(auth, semail.value, spassword.value)
 // login
 
 let login = document.getElementById("login-btn");
-login.addEventListener("click", signin);
-function signin(){
-  let lemail = document.getElementById("lemail").value
-  let lpassword = document.getElementById("lpassword").value
-  console.log(lemail, lpassword);
+login.addEventListener("click", singin);
 
 
-createUserWithEmailAndPassword(auth, lemail.value, lpassword.value)
+function singin(){
+  let lname = document.getElementById("lname")
+  let lemail = document.getElementById("lemail")
+  let lpassword = document.getElementById("lpassword")
+  console.log( lemail, lpassword);
+
+signInWithEmailAndPassword(auth, lemail.value, lpassword.value)
   .then((userCredential) => {
     // Signed in 
     var user = userCredential.user;
