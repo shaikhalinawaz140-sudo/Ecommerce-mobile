@@ -7,22 +7,23 @@ import { signInWithEmailAndPassword,
  } 
 from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
 
-let signup= document.getElementById("signup-btn");
+const signup= document.getElementById("signup-btn");
+
+
 
 signup.addEventListener("click", singup);
 function singup(){
-  let sname = document.getElementById("sname")
-  let semail = document.getElementById("semail")
-  let spassword = document.getElementById("spassword")
+  const sname = document.getElementById("sname").value.trim();
+  const semail = document.getElementById("semail").value.trim();  // <- email defined yahan
+  const spassword = document.getElementById("spassword").value.trim();
   console.log(sname, semail, spassword);
-
 createUserWithEmailAndPassword(auth, semail.value, spassword.value)
   .then((userCredential) => {
     // Signed in 
-    var user = userCredential.user;
+   alert("User created successfully: " + semail);
     // ...
-      if (!email.includes("@")) return alert("Enter valid email");
-  if (password.length < 6) return alert("Password must be 6+ chars");
+      if (!semail.includes("@")) return alert("Enter valid email");
+  if (spassword.length < 6) return alert("Password must be 6+ chars");
 
     alert("User created successfully");
   })
