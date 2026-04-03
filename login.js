@@ -3,6 +3,7 @@ import { auth } from "./fb.js";
 // ✅ correct import
 import { signInWithEmailAndPassword,
    createUserWithEmailAndPassword,
+  
  } 
 from "https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js";
 
@@ -29,7 +30,7 @@ createUserWithEmailAndPassword(auth, semail.value, spassword.value)
     var errorCode = error.code;
     var errorMessage = error.message;
     alert("Error: " + errorMessage);
-    window.location.href = "index2.html";
+    // window.location.href = "index2.html";
     // ..
 })};
 
@@ -44,7 +45,7 @@ function singin(){
   let lname = document.getElementById("lname")
   let lemail = document.getElementById("lemail")
   let lpassword = document.getElementById("lpassword")
-  console.log( lemail, lpassword);
+  console.log( lname, lemail, lpassword);
 
 signInWithEmailAndPassword(auth, lemail.value, lpassword.value)
   .then((userCredential) => {
