@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+body{
+  background:#0f172a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:sans-serif;
+}
+
+.box{
+  background:#1e293b;
+  padding:30px;
+  border-radius:12px;
+  width:300px;
+  text-align:center;
+  color:#fff;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border:none;
+  border-radius:8px;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+.login-btn{
+  background:linear-gradient(90deg,#7c3aed,#06b6d4);
+  color:#fff;
+}
+
+.google{
+  background:#fff;
+  color:#000;
+}
+
+p{
+  margin-top:12px;
+  color:#94a3b8;
+  font-size:14px;
+}
+
+a{
+  color:#06b6d4;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+a:hover{
+  text-decoration:underline;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Login</h2>
+  <form id="loginForm">
+    <input type="email" placeholder="Email " id="lemail">
+    <input type="password" placeholder="Password" id="lpassword">
+  </form>
+  <button class="login-btn">Login</button>
+  <button class="google">Continue with Google</button>
+
+  <p>Don't have an account? <a href="./index3.html">Sign Up</a></p>
+</div>
+
+<script src="index2.js" type="module"></script>
+</body>
+</html>
